@@ -1,0 +1,2 @@
+User-agent: *
+Sitemap: https://www.rahatrehab.org/sitemap_index.xml
